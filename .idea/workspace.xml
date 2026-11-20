@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="e07f735b-7881-4ca7-84d6-f4652723462c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ingestao_de_dados.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Ingestao_de_dados.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Limpeza_e_preparacao.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Limpeza_e_preparacao.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
